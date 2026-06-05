@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport"
+  content="width=device-width, initial-scale=1.0">
+
+  <title>Ultimate Quiz Arena</title>
+
+  <link rel="preconnect"
+  href="https://fonts.googleapis.com">
+
+  <link rel="preconnect"
+  href="https://fonts.gstatic.com"
+  crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+  rel="stylesheet">
+
+  <link rel="stylesheet"
+  href="style.css">
+
+</head>
+
+<body>
+
+<div class="bg-animation"></div>
+
+<div class="container">
+
+  <!-- START SCREEN -->
+
+  <div class="start-screen"
+  id="startScreen">
+
+    <div class="logo">
+      ⚡ QUIZ MASTER ⚡
+    </div>
+
+    <h1>
+      Ultimate Quiz Arena
+    </h1>
+
+    <p>
+      Challenge your brain with
+      exciting questions, score
+      points, and unlock your
+      quiz power! 🚀
+    </p>
+
+    <div class="quiz-select">
+
+      <label>
+        Choose Number of Questions
+      </label>
+
+      <select id="questionCount">
+
+        <option value="3">3 Questions</option>
+
+        <option value="5">
+          5 Questions
+        </option>
+
+        <option value="7">
+          7 Questions
+        </option>
+
+        <option value="10">
+          10 Questions
+        </option>
+
+      </select>
+
+    </div>
+
+    <button id="startBtn">
+      Start Quiz 🚀
+    </button>
+
+  </div>
+
+  <!-- QUIZ SCREEN -->
+
+  <div class="quiz-screen"
+  id="quizScreen">
+
+    <div class="top-bar">
+
+      <div class="progress"
+      id="progress">
+      </div>
+
+      <div class="score-box">
+        ⭐ Score:
+        <span id="liveScore">
+          0
+        </span>
+      </div>
+
+    </div>
+
+    <div class="question-card">
+
+      <h2 id="questionText">
+      </h2>
+
+      <div class="options"
+      id="optionsContainer">
+      </div>
+
+    </div>
+
+    <div class="buttons">
+
+      <button id="prevBtn">
+        Previous
+      </button>
+
+      <button id="nextBtn">
+        Next
+      </button>
+
+    </div>
+
+  </div>
+
+  <!-- RESULT SCREEN -->
+
+  <div class="result-screen"
+  id="resultScreen">
+
+    <h1 id="emojiResult">
+      🎉
+    </h1>
+
+    <h2>
+      Quiz Finished!
+    </h2>
+
+    <p id="resultMessage">
+    </p>
+
+    <div class="final-score"
+    id="finalScore">
+    </div>
+
+    <button id="showAnswersBtn">
+      Show Answers 📖
+    </button>
+
+    <button onclick="restartQuiz()">
+      Play Again 🔥
+    </button>
+
+    <!-- ANSWERS -->
+
+    <div class="answers-box"
+    id="answersBox">
+    </div>
+
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
